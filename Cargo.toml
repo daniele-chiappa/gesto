@@ -13,7 +13,7 @@ publish = false
 # wgpu 31.0.x is 14 days old on 2026-12-19: until then 30.0.2.
 [workspace.dependencies]
 wgpu = { version = "=30.0.2", default-features = false }
-glam = { version = "=0.34.2", features = ["bytemuck"] }
+glam = { version = "=0.34.3", features = ["bytemuck"] }
 bytemuck = { version = "=1.25.2", features = ["derive"] }
 gltf = { version = "=1.4.1", default-features = false, features = ["utils", "names"] }
 # The wasm-bindgen crate must match the wasm-bindgen-cli in the build image (0.2.129).
