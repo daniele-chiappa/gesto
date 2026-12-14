@@ -1,0 +1,21 @@
+# The context holds the sources (BUILD=source) and the tools' outputs
+# (BUILD=prebuilt); nothing else.
+*
+!Cargo.toml
+!Cargo.lock
+!rustfmt.toml
+!LICENSE
+!NOTICE.md
+!crates
+!assets
+!examples
+!library
+!web
+!tools
+!out/alpine/gesto
+!dist/web
+web/pkg
+web/spike
+tools/spike
+tools/local.env
+**/__pycache__

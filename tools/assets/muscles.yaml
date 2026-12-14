@@ -1,0 +1,50 @@
+# Gesto's muscle catalogue for the skin map (decision D3): superficial muscles,
+# grouped as exercise descriptions name them. Each gets two ids in the map,
+# right = 1 + 2·index, left = 2 + 2·index (0 is skin without a muscle).
+#
+# elements: BodyParts3D 4.0 element files of the right side (is-a tree); the
+#   left side is the mirrored file (suffix M) unless `left` lists its own.
+#   Empty: BodyParts3D lacks the muscle, the region is drawn by us (CC0).
+# region: which body segments may carry it when BodyParts3D's anatomical
+#   pose is mapped onto Anny (hands lie against the thighs there):
+#   arm, shoulder, trunk, neck, hip, thigh, leg.
+# wger: the muscle id(s) in wger's catalogue (15 muscles), for exercise data;
+#   still to be checked against wger's API (phase F4).
+muscles:
+  - {key: pectoralis_major_clavicular, en: "Pectoralis major, clavicular head", it: "Gran pettorale, capo clavicolare", region: shoulder, elements: [FJ1447], wger: [4]}
+  - {key: pectoralis_major_sternal, en: "Pectoralis major, sternocostal head", it: "Gran pettorale, capo sternocostale", region: shoulder, elements: [FJ1446, FJ1464], wger: [4]}
+  - {key: deltoid_anterior, en: "Deltoid, anterior", it: "Deltoide anteriore", region: shoulder, elements: [FJ1468], wger: [2]}
+  - {key: deltoid_lateral, en: "Deltoid, lateral", it: "Deltoide laterale", region: shoulder, elements: [FJ1467], wger: []}
+  - {key: deltoid_posterior, en: "Deltoid, posterior", it: "Deltoide posteriore", region: shoulder, elements: [FJ1513], wger: []}
+  - {key: biceps_brachii, en: "Biceps brachii", it: "Bicipite brachiale", region: arm, elements: [FJ1478, FJ1512], wger: [1]}
+  - {key: triceps_brachii, en: "Triceps brachii", it: "Tricipite brachiale", region: arm, elements: [FJ1477, FJ1479, FJ1480], wger: [5]}
+  - {key: brachialis, en: "Brachialis", it: "Brachiale", region: arm, elements: [FJ1486], wger: [13]}
+  - {key: brachioradialis, en: "Brachioradialis", it: "Brachioradiale", region: arm, elements: [FJ1487], wger: []}
+  - {key: forearm_flexors, en: "Forearm flexors", it: "Flessori dell'avambraccio", region: arm, elements: [FJ1496, FJ1473, FJ1518, FJ1502, FJ1475, FJ1499], wger: []}
+  - {key: forearm_extensors, en: "Forearm extensors", it: "Estensori dell'avambraccio", region: arm, elements: [FJ1490, FJ1492, FJ1472, FJ1517], wger: []}
+  - {key: trapezius_upper, en: "Trapezius, upper", it: "Trapezio superiore", region: shoulder, elements: [FJ1521], wger: [9]}
+  - {key: trapezius_middle, en: "Trapezius, middle", it: "Trapezio medio", region: shoulder, elements: [FJ1554], wger: [9]}
+  - {key: trapezius_lower, en: "Trapezius, lower", it: "Trapezio inferiore", region: shoulder, elements: [FJ1520], wger: [9]}
+  - {key: infraspinatus, en: "Infraspinatus and teres minor", it: "Sottospinato e piccolo rotondo", region: shoulder, elements: [FJ1500, FJ1508], wger: []}
+  - {key: teres_major, en: "Teres major", it: "Grande rotondo", region: shoulder, elements: [FJ1507], wger: []}
+  - {key: latissimus_dorsi, en: "Latissimus dorsi", it: "Gran dorsale", region: shoulder, elements: [], wger: [12]}
+  - {key: rhomboids, en: "Rhomboids", it: "Romboidi", region: shoulder, elements: [FJ1536], wger: []}
+  - {key: serratus_anterior, en: "Serratus anterior", it: "Dentato anteriore", region: shoulder, elements: [FJ1459], wger: [3]}
+  - {key: rectus_abdominis, en: "Rectus abdominis", it: "Retto dell'addome", region: trunk, elements: [], wger: [6]}
+  - {key: external_oblique, en: "External oblique", it: "Obliquo esterno", region: trunk, elements: [FJ1452], wger: [14]}
+  - {key: erector_spinae, en: "Erector spinae", it: "Erettori della colonna", region: trunk, elements: [FJ1527, FJ1528, FJ1535, FJ1544], wger: []}
+  - {key: gluteus_maximus, en: "Gluteus maximus", it: "Grande gluteo", region: hip, elements: [FJ1418], wger: [8]}
+  - {key: gluteus_medius, en: "Gluteus medius", it: "Medio gluteo", region: hip, elements: [FJ1419], wger: []}
+  - {key: tensor_fasciae_latae, en: "Tensor fasciae latae", it: "Tensore della fascia lata", region: hip, elements: [FJ1438], wger: []}
+  - {key: rectus_femoris, en: "Rectus femoris", it: "Retto femorale", region: hip, elements: [FJ1433], wger: [10]}
+  - {key: vastus_lateralis, en: "Vastus lateralis", it: "Vasto laterale", region: thigh, elements: [FJ1442], wger: [10]}
+  - {key: vastus_medialis, en: "Vastus medialis", it: "Vasto mediale", region: thigh, elements: [FJ1443], wger: [10]}
+  - {key: sartorius, en: "Sartorius", it: "Sartorio", region: hip, elements: [FJ1434], wger: []}
+  - {key: adductors, en: "Adductors", it: "Adduttori", region: hip, elements: [FJ1402, FJ1403, FJ1421, FJ1427], wger: []}
+  - {key: biceps_femoris, en: "Biceps femoris", it: "Bicipite femorale", region: hip, elements: [FJ1395, FJ1444], wger: [11]}
+  - {key: medial_hamstrings, en: "Semitendinosus and semimembranosus", it: "Semitendinoso e semimembranoso", region: hip, elements: [FJ1436, FJ1435], wger: []}
+  - {key: gastrocnemius, en: "Gastrocnemius", it: "Gastrocnemio", region: leg, elements: [FJ1394, FJ1397], wger: [7]}
+  - {key: soleus, en: "Soleus", it: "Soleo", region: leg, elements: [FJ1437], wger: [15]}
+  - {key: tibialis_anterior, en: "Tibialis anterior", it: "Tibiale anteriore", region: leg, elements: [FJ1439], wger: []}
+  - {key: fibularis, en: "Fibularis longus", it: "Peroneo lungo", region: leg, elements: [FJ1410], wger: []}
+  - {key: sternocleidomastoid, en: "Sternocleidomastoid", it: "Sternocleidomastoideo", region: neck, elements: [FJ1595], left: [FJ1573], wger: []}

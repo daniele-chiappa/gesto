@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gesto</title>
+<link rel="stylesheet" href="./viewer.css">
+</head>
+<body>
+<main>
+  <section id="stage">
+    <canvas id="view" aria-label="Il corpo che esegue l'esercizio"></canvas>
+    <div id="handles" hidden></div>
+    <div id="phase" aria-live="polite"></div>
+    <div id="inline-msg" hidden role="status"></div>
+    <section id="legend" aria-label="Legenda dello sforzo">
+      <div class="legend-head">
+        <span title="Quanto lavora ogni muscolo: la parte della forza massima che il carico gli chiede">Sforzo</span>
+        <div class="toggle" role="group" aria-label="Come si vede il corpo">
+          <button id="view-skin" type="button" aria-pressed="true" title="Si vedono solo i muscoli al lavoro">Pelle</button>
+          <button id="view-muscles" type="button" aria-pressed="false" title="Tutti i muscoli, col contorno">Muscoli</button>
+        </div>
+      </div>
+      <ol id="ramp" aria-label="Scala dello sforzo">
+        <li data-a="0.1"><span></span>&lt;20%</li>
+        <li data-a="0.3"><span></span>20–40</li>
+        <li data-a="0.5"><span></span>40–60</li>
+        <li data-a="0.8"><span></span>&gt;60%</li>
+      </ol>
+      <ul id="now" aria-label="I muscoli al lavoro adesso: passaci sopra per vederli sul corpo e la loro curva nel tempo"></ul>
+    </section>
+    <div id="timeline" aria-label="Linea del tempo: le fasi e le pose chiave">
+      <svg id="curve" viewBox="0 0 1 1" preserveAspectRatio="none" aria-hidden="true" hidden><polyline points=""/></svg>
+      <div id="segments"></div>
+      <div id="playhead" hidden></div>
+      <div id="markers"></div>
+    </div>
+    <div id="bar">
+      <button id="play" type="button" aria-label="Pausa">❚❚</button>
+      <input id="time" type="range" min="0" max="1" step="0.001" value="0" aria-label="Istante della ripetizione">
+      <span id="clock">0,0 s</span>
+      <label>Vista <input id="yaw" type="range" min="-3.14" max="3.14" step="0.01" value="0.6"></label>
+      <label>Colore <select id="palette" aria-label="Colore dello sforzo">
+        <option value="red">Rosso</option>
+        <option value="amber">Ambra</option>
+        <option value="blue">Blu</option>
+        <option value="purple">Viola</option>
+        <option value="green">Verde</option>
+      </select></label>
+      <span id="engine"></span>
+    </div>
+  </section>
+  <aside id="panel">
+    <header>
+      <h1>Gesto</h1>
+      <button id="undo" type="button" disabled aria-label="Annulla" title="Annulla (Ctrl+Z)">↶</button>
+      <button id="redo" type="button" disabled aria-label="Ripeti" title="Ripeti (Ctrl+Shift+Z)">↷</button>
+      <select id="example" aria-label="Esempio"></select>
+      <select id="body" aria-label="Corpo">
+        <option value="male">Uomo</option>
+        <option value="female">Donna</option>
+      </select>
+    </header>
+    <div id="tabs" role="tablist" aria-label="Editor">
+      <button id="tab-pose" type="button" role="tab" aria-controls="pane-pose">Posa</button>
+      <button id="tab-move" type="button" role="tab" aria-controls="pane-move">Movimento</button>
+      <button id="tab-lib" type="button" role="tab" aria-controls="pane-lib">Libreria</button>
+      <button id="tab-body" type="button" role="tab" aria-controls="pane-body">Corpo</button>
+      <button id="tab-text" type="button" role="tab" aria-controls="pane-text">Testo</button>
+    </div>
+    <div id="pane-pose" class="pane" role="tabpanel" aria-labelledby="tab-pose">
+      <div id="pose-list"></div>
+      <div id="pose-body"></div>
+    </div>
+    <div id="pane-move" class="pane" role="tabpanel" aria-labelledby="tab-move" hidden></div>
+    <div id="pane-lib" class="pane" role="tabpanel" aria-labelledby="tab-lib" hidden></div>
+    <div id="pane-body" class="pane" role="tabpanel" aria-labelledby="tab-body" hidden></div>
+    <div id="pane-text" class="pane" role="tabpanel" aria-labelledby="tab-text" hidden>
+      <textarea id="source" spellcheck="false" aria-label="Esercizio in YAML"></textarea>
+      <div id="actions">
+        <button id="apply" type="button">Carica l'esercizio</button>
+      </div>
+      <div id="report"></div>
+    </div>
+    <footer id="foot">
+      <button id="status" type="button" title="Il resoconto completo, nella scheda Testo"></button>
+      <div id="edit-msg" role="alert" hidden></div>
+      <button id="save" type="button" hidden disabled>Salva nella nota</button>
+      <div id="note" hidden aria-live="polite">
+        <span id="note-state"></span>
+        <button id="reload" type="button" hidden>Ricarica la nota</button>
+        <button id="force" type="button" hidden>Salva comunque</button>
+      </div>
+    </footer>
+  </aside>
+</main>
+<script type="module" src="./viewer.js"></script>
+</body>
+</html>

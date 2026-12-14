@@ -1,0 +1,143 @@
+name: CI
+# A PR or a push to main: rustfmt, clippy and the tests, then the image
+# built from the sources and tried without a GPU. A tag vX.Y.Z (the version
+# of Cargo.toml) also pushes the image to GHCR as :X.Y.Z and :latest and
+# makes the release with its section of CHANGELOG.md.
+# Everything runs in docker/Dockerfile's stages: the same toolchain as
+# tools/*.sh on a workstation.
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+    tags: ["v*.*.*"]
+
+permissions:
+  contents: read
+
+env:
+  REGISTRY: ghcr.io
+  IMAGE: daniele-chiappa/gesto
+
+jobs:
+  build:
+    name: Checks and image
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    permissions:
+      contents: write   # the release
+      packages: write
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Version and notes
+        id: meta
+        run: |
+          set -eu
+          VERSION=$(sed -n 's/^version = "\(.*\)"/\1/p' Cargo.toml | head -1)
+          case "$GITHUB_REF" in
+            refs/tags/v*)
+              if [ "${GITHUB_REF_NAME#v}" != "$VERSION" ]; then
+                echo "tag $GITHUB_REF_NAME, but Cargo.toml says $VERSION"
+                exit 1
+              fi
+              awk -v ver="$VERSION" '$0 ~ "^## \\[" ver "\\]" {f=1; next} f && /^## \[/ {exit} f {print}' \
+                CHANGELOG.md > "$RUNNER_TEMP/notes.md"
+              if [ ! -s "$RUNNER_TEMP/notes.md" ]; then
+                echo "CHANGELOG.md has no section [$VERSION]"
+                exit 1
+              fi
+              # Relative links of the CHANGELOG point into the tag's tree.
+              sed -i -E "s#\]\((\./)?([A-Za-z0-9_./-]+)\)#](https://github.com/${GITHUB_REPOSITORY}/blob/${GITHUB_REF_NAME}/\2)#g" "$RUNNER_TEMP/notes.md"
+              ;;
+            *) VERSION="$VERSION-dev" ;;
+          esac
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          echo "base=$REGISTRY/$IMAGE" >> "$GITHUB_OUTPUT"
+
+      - name: rustfmt, clippy and the tests
+        run: docker build --progress plain -f docker/Dockerfile --target check .
+
+      - name: Build the image from the sources
+        # The version comes from Cargo.toml and the tag's name: through the
+        # environment, never pasted into the script.
+        env:
+          VERSION: ${{ steps.meta.outputs.version }}
+          BASE: ${{ steps.meta.outputs.base }}
+        run: |
+          set -eu
+          docker build --progress plain -f docker/Dockerfile --build-arg BUILD=source \
+            --build-arg VERSION="$VERSION" --build-arg REVISION="$GITHUB_SHA" -t "$BASE:$VERSION" .
+          docker images "$BASE"
+
+      - name: Try it
+        # No network, read-only, as the plugin runs it: the catalogue, the
+        # library, an example validated, and a render on lavapipe.
+        env:
+          VERSION: ${{ steps.meta.outputs.version }}
+          BASE: ${{ steps.meta.outputs.base }}
+        run: |
+          set -eu
+          img="$BASE:$VERSION"
+          run() { docker run --rm -i --network none --read-only --tmpfs /tmp "$img" "$@"; }
+          run version
+          run catalog | head -c 200; echo
+          test "$(run exercises | grep -c .)" -ge 40
+          run validate - < examples/squat.md
+          run validate - --body female --build height=1.70,weight=60,muscle=0.4 < examples/rematore-trx.md
+          mkdir -p "$RUNNER_TEMP/out" && chmod 777 "$RUNNER_TEMP/out"
+          docker run --rm -i --network none --read-only --tmpfs /tmp -v "$RUNNER_TEMP/out:/out" "$img" \
+            render - --out /out/squat.png --views front,side < examples/squat.md
+          test "$(head -c 8 "$RUNNER_TEMP/out/squat.png" | od -An -tx1 | tr -d ' \n')" = 89504e470d0a1a0a
+          ls -l "$RUNNER_TEMP/out/squat.png"
+          # The notices, the crates' texts, the about page, MediaPipe and the
+          # precompressed wasm are where the plugin serves them from.
+          docker run --rm --network none --entrypoint /bin/sh "$img" -c 'set -e
+            test -s /licenses/gesto/NOTICE.md
+            test "$(ls /licenses/gesto/crates/ | wc -l)" -ge 50
+            test -s /usr/share/gesto/web/app/about.html
+            test -s /usr/share/gesto/web/vendor/mediapipe/pose_landmarker.task
+            test -s /usr/share/gesto/web/pkg/full/gesto_web_bg.wasm.br
+            test -s /usr/share/gesto/web/pkg/webgpu/gesto_web_bg.wasm.br'
+
+      - name: Login to GHCR
+        if: startsWith(github.ref, 'refs/tags/v')
+        # The docker CLI, not a third-party action.
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: echo "$TOKEN" | docker login "$REGISTRY" -u "$GITHUB_ACTOR" --password-stdin
+
+      - name: Push
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          VERSION: ${{ steps.meta.outputs.version }}
+          BASE: ${{ steps.meta.outputs.base }}
+        run: |
+          set -eu
+          docker tag "$BASE:$VERSION" "$BASE:latest"
+          docker push "$BASE:$VERSION"
+          docker push "$BASE:latest"
+          echo "digest: $(docker inspect --format '{{index .RepoDigests 0}}' "$BASE:$VERSION")"
+
+      - name: Release
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          VERSION: ${{ steps.meta.outputs.version }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" --verify-tag \
+            --title "Gesto $VERSION" --notes-file "$RUNNER_TEMP/notes.md"
+
+      - name: Summary
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          VERSION: ${{ steps.meta.outputs.version }}
+          BASE: ${{ steps.meta.outputs.base }}
+        run: |
+          {
+            echo "### Pushed"
+            echo "- \`$BASE:$VERSION\` (amd64), \`$(docker inspect --format '{{index .RepoDigests 0}}' "$BASE:$VERSION")\`"
+            echo "- \`$BASE:latest\`"
+          } >> "$GITHUB_STEP_SUMMARY"

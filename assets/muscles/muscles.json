@@ -1,0 +1,900 @@
+{
+ "attribution": "Muscle map derived from BodyParts3D, (c) The Database Center for Life Science, licensed under CC Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/); projected onto Anny/MakeHuman (CC0) by gesto's tools/assets/bp3d_map.py.",
+ "size": 1024,
+ "muscles": [
+  {
+   "id": 1,
+   "key": "pectoralis_major_clavicular",
+   "side": "R",
+   "en": "Pectoralis major, clavicular head",
+   "it": "Gran pettorale, capo clavicolare",
+   "wger": [
+    4
+   ],
+   "source": "BodyParts3D FJ1447",
+   "texels": 4525,
+   "texels_raw": 4570
+  },
+  {
+   "id": 2,
+   "key": "pectoralis_major_clavicular",
+   "side": "L",
+   "en": "Pectoralis major, clavicular head",
+   "it": "Gran pettorale, capo clavicolare",
+   "wger": [
+    4
+   ],
+   "source": "BodyParts3D FJ1447M",
+   "texels": 4299,
+   "texels_raw": 4282
+  },
+  {
+   "id": 3,
+   "key": "pectoralis_major_sternal",
+   "side": "R",
+   "en": "Pectoralis major, sternocostal head",
+   "it": "Gran pettorale, capo sternocostale",
+   "wger": [
+    4
+   ],
+   "source": "BodyParts3D FJ1446 FJ1464",
+   "texels": 13156,
+   "texels_raw": 13091
+  },
+  {
+   "id": 4,
+   "key": "pectoralis_major_sternal",
+   "side": "L",
+   "en": "Pectoralis major, sternocostal head",
+   "it": "Gran pettorale, capo sternocostale",
+   "wger": [
+    4
+   ],
+   "source": "BodyParts3D FJ1446M FJ1464M",
+   "texels": 12931,
+   "texels_raw": 12925
+  },
+  {
+   "id": 5,
+   "key": "deltoid_anterior",
+   "side": "R",
+   "en": "Deltoid, anterior",
+   "it": "Deltoide anteriore",
+   "wger": [
+    2
+   ],
+   "source": "BodyParts3D FJ1468",
+   "texels": 2589,
+   "texels_raw": 2591
+  },
+  {
+   "id": 6,
+   "key": "deltoid_anterior",
+   "side": "L",
+   "en": "Deltoid, anterior",
+   "it": "Deltoide anteriore",
+   "wger": [
+    2
+   ],
+   "source": "BodyParts3D FJ1468M",
+   "texels": 2694,
+   "texels_raw": 2697
+  },
+  {
+   "id": 7,
+   "key": "deltoid_lateral",
+   "side": "R",
+   "en": "Deltoid, lateral",
+   "it": "Deltoide laterale",
+   "wger": [],
+   "source": "BodyParts3D FJ1467",
+   "texels": 2290,
+   "texels_raw": 2281
+  },
+  {
+   "id": 8,
+   "key": "deltoid_lateral",
+   "side": "L",
+   "en": "Deltoid, lateral",
+   "it": "Deltoide laterale",
+   "wger": [],
+   "source": "BodyParts3D FJ1467M",
+   "texels": 2253,
+   "texels_raw": 2250
+  },
+  {
+   "id": 9,
+   "key": "deltoid_posterior",
+   "side": "R",
+   "en": "Deltoid, posterior",
+   "it": "Deltoide posteriore",
+   "wger": [],
+   "source": "BodyParts3D FJ1513",
+   "texels": 1498,
+   "texels_raw": 1510
+  },
+  {
+   "id": 10,
+   "key": "deltoid_posterior",
+   "side": "L",
+   "en": "Deltoid, posterior",
+   "it": "Deltoide posteriore",
+   "wger": [],
+   "source": "BodyParts3D FJ1513M",
+   "texels": 1528,
+   "texels_raw": 1520
+  },
+  {
+   "id": 11,
+   "key": "biceps_brachii",
+   "side": "R",
+   "en": "Biceps brachii",
+   "it": "Bicipite brachiale",
+   "wger": [
+    1
+   ],
+   "source": "BodyParts3D FJ1478 FJ1512",
+   "texels": 4183,
+   "texels_raw": 4175
+  },
+  {
+   "id": 12,
+   "key": "biceps_brachii",
+   "side": "L",
+   "en": "Biceps brachii",
+   "it": "Bicipite brachiale",
+   "wger": [
+    1
+   ],
+   "source": "BodyParts3D FJ1478M FJ1512M",
+   "texels": 4152,
+   "texels_raw": 4140
+  },
+  {
+   "id": 13,
+   "key": "triceps_brachii",
+   "side": "R",
+   "en": "Triceps brachii",
+   "it": "Tricipite brachiale",
+   "wger": [
+    5
+   ],
+   "source": "BodyParts3D FJ1477 FJ1479 FJ1480",
+   "texels": 2495,
+   "texels_raw": 2436
+  },
+  {
+   "id": 14,
+   "key": "triceps_brachii",
+   "side": "L",
+   "en": "Triceps brachii",
+   "it": "Tricipite brachiale",
+   "wger": [
+    5
+   ],
+   "source": "BodyParts3D FJ1477M FJ1479M FJ1480M",
+   "texels": 2487,
+   "texels_raw": 2456
+  },
+  {
+   "id": 15,
+   "key": "brachialis",
+   "side": "R",
+   "en": "Brachialis",
+   "it": "Brachiale",
+   "wger": [
+    13
+   ],
+   "source": "BodyParts3D FJ1486",
+   "texels": 824,
+   "texels_raw": 833
+  },
+  {
+   "id": 16,
+   "key": "brachialis",
+   "side": "L",
+   "en": "Brachialis",
+   "it": "Brachiale",
+   "wger": [
+    13
+   ],
+   "source": "BodyParts3D FJ1486M",
+   "texels": 828,
+   "texels_raw": 834
+  },
+  {
+   "id": 17,
+   "key": "brachioradialis",
+   "side": "R",
+   "en": "Brachioradialis",
+   "it": "Brachioradiale",
+   "wger": [],
+   "source": "BodyParts3D FJ1487",
+   "texels": 2984,
+   "texels_raw": 2980
+  },
+  {
+   "id": 18,
+   "key": "brachioradialis",
+   "side": "L",
+   "en": "Brachioradialis",
+   "it": "Brachioradiale",
+   "wger": [],
+   "source": "BodyParts3D FJ1487M",
+   "texels": 2902,
+   "texels_raw": 2905
+  },
+  {
+   "id": 19,
+   "key": "forearm_flexors",
+   "side": "R",
+   "en": "Forearm flexors",
+   "it": "Flessori dell'avambraccio",
+   "wger": [],
+   "source": "BodyParts3D FJ1496 FJ1473 FJ1518 FJ1502 FJ1475 FJ1499",
+   "texels": 4036,
+   "texels_raw": 3993
+  },
+  {
+   "id": 20,
+   "key": "forearm_flexors",
+   "side": "L",
+   "en": "Forearm flexors",
+   "it": "Flessori dell'avambraccio",
+   "wger": [],
+   "source": "BodyParts3D FJ1496M FJ1473M FJ1518M FJ1502M FJ1475M FJ1499M",
+   "texels": 3907,
+   "texels_raw": 3929
+  },
+  {
+   "id": 21,
+   "key": "forearm_extensors",
+   "side": "R",
+   "en": "Forearm extensors",
+   "it": "Estensori dell'avambraccio",
+   "wger": [],
+   "source": "BodyParts3D FJ1490 FJ1492 FJ1472 FJ1517",
+   "texels": 3840,
+   "texels_raw": 3828
+  },
+  {
+   "id": 22,
+   "key": "forearm_extensors",
+   "side": "L",
+   "en": "Forearm extensors",
+   "it": "Estensori dell'avambraccio",
+   "wger": [],
+   "source": "BodyParts3D FJ1490M FJ1492M FJ1472M FJ1517M",
+   "texels": 3795,
+   "texels_raw": 3812
+  },
+  {
+   "id": 23,
+   "key": "trapezius_upper",
+   "side": "R",
+   "en": "Trapezius, upper",
+   "it": "Trapezio superiore",
+   "wger": [
+    9
+   ],
+   "source": "BodyParts3D FJ1521",
+   "texels": 10805,
+   "texels_raw": 10804
+  },
+  {
+   "id": 24,
+   "key": "trapezius_upper",
+   "side": "L",
+   "en": "Trapezius, upper",
+   "it": "Trapezio superiore",
+   "wger": [
+    9
+   ],
+   "source": "BodyParts3D FJ1521M",
+   "texels": 13129,
+   "texels_raw": 13041
+  },
+  {
+   "id": 25,
+   "key": "trapezius_middle",
+   "side": "R",
+   "en": "Trapezius, middle",
+   "it": "Trapezio medio",
+   "wger": [
+    9
+   ],
+   "source": "BodyParts3D FJ1554",
+   "texels": 1894,
+   "texels_raw": 1945
+  },
+  {
+   "id": 26,
+   "key": "trapezius_middle",
+   "side": "L",
+   "en": "Trapezius, middle",
+   "it": "Trapezio medio",
+   "wger": [
+    9
+   ],
+   "source": "BodyParts3D FJ1554M",
+   "texels": 2053,
+   "texels_raw": 2031
+  },
+  {
+   "id": 27,
+   "key": "trapezius_lower",
+   "side": "R",
+   "en": "Trapezius, lower",
+   "it": "Trapezio inferiore",
+   "wger": [
+    9
+   ],
+   "source": "BodyParts3D FJ1520",
+   "texels": 3664,
+   "texels_raw": 3661
+  },
+  {
+   "id": 28,
+   "key": "trapezius_lower",
+   "side": "L",
+   "en": "Trapezius, lower",
+   "it": "Trapezio inferiore",
+   "wger": [
+    9
+   ],
+   "source": "BodyParts3D FJ1520M",
+   "texels": 3932,
+   "texels_raw": 3951
+  },
+  {
+   "id": 29,
+   "key": "infraspinatus",
+   "side": "R",
+   "en": "Infraspinatus and teres minor",
+   "it": "Sottospinato e piccolo rotondo",
+   "wger": [],
+   "source": "BodyParts3D FJ1500 FJ1508",
+   "texels": 704,
+   "texels_raw": 679
+  },
+  {
+   "id": 30,
+   "key": "infraspinatus",
+   "side": "L",
+   "en": "Infraspinatus and teres minor",
+   "it": "Sottospinato e piccolo rotondo",
+   "wger": [],
+   "source": "BodyParts3D FJ1500M FJ1508M",
+   "texels": 685,
+   "texels_raw": 667
+  },
+  {
+   "id": 31,
+   "key": "teres_major",
+   "side": "R",
+   "en": "Teres major",
+   "it": "Grande rotondo",
+   "wger": [],
+   "source": "BodyParts3D FJ1507",
+   "texels": 167,
+   "texels_raw": 198
+  },
+  {
+   "id": 32,
+   "key": "teres_major",
+   "side": "L",
+   "en": "Teres major",
+   "it": "Grande rotondo",
+   "wger": [],
+   "source": "BodyParts3D FJ1507M",
+   "texels": 152,
+   "texels_raw": 182
+  },
+  {
+   "id": 33,
+   "key": "latissimus_dorsi",
+   "side": "R",
+   "en": "Latissimus dorsi",
+   "it": "Gran dorsale",
+   "wger": [
+    12
+   ],
+   "source": "gesto (to draw)",
+   "texels": 12069,
+   "texels_raw": 12046
+  },
+  {
+   "id": 34,
+   "key": "latissimus_dorsi",
+   "side": "L",
+   "en": "Latissimus dorsi",
+   "it": "Gran dorsale",
+   "wger": [
+    12
+   ],
+   "source": "gesto (to draw)",
+   "texels": 12086,
+   "texels_raw": 12074
+  },
+  {
+   "id": 35,
+   "key": "rhomboids",
+   "side": "R",
+   "en": "Rhomboids",
+   "it": "Romboidi",
+   "wger": [],
+   "source": "BodyParts3D FJ1536",
+   "texels": 66,
+   "texels_raw": 127
+  },
+  {
+   "id": 36,
+   "key": "rhomboids",
+   "side": "L",
+   "en": "Rhomboids",
+   "it": "Romboidi",
+   "wger": [],
+   "source": "BodyParts3D FJ1536M",
+   "texels": 116,
+   "texels_raw": 103
+  },
+  {
+   "id": 37,
+   "key": "serratus_anterior",
+   "side": "R",
+   "en": "Serratus anterior",
+   "it": "Dentato anteriore",
+   "wger": [
+    3
+   ],
+   "source": "BodyParts3D FJ1459",
+   "texels": 1112,
+   "texels_raw": 1110
+  },
+  {
+   "id": 38,
+   "key": "serratus_anterior",
+   "side": "L",
+   "en": "Serratus anterior",
+   "it": "Dentato anteriore",
+   "wger": [
+    3
+   ],
+   "source": "BodyParts3D FJ1459M",
+   "texels": 1073,
+   "texels_raw": 1092
+  },
+  {
+   "id": 39,
+   "key": "rectus_abdominis",
+   "side": "R",
+   "en": "Rectus abdominis",
+   "it": "Retto dell'addome",
+   "wger": [
+    6
+   ],
+   "source": "gesto (to draw)",
+   "texels": 10953,
+   "texels_raw": 10943
+  },
+  {
+   "id": 40,
+   "key": "rectus_abdominis",
+   "side": "L",
+   "en": "Rectus abdominis",
+   "it": "Retto dell'addome",
+   "wger": [
+    6
+   ],
+   "source": "gesto (to draw)",
+   "texels": 10782,
+   "texels_raw": 10772
+  },
+  {
+   "id": 41,
+   "key": "external_oblique",
+   "side": "R",
+   "en": "External oblique",
+   "it": "Obliquo esterno",
+   "wger": [
+    14
+   ],
+   "source": "BodyParts3D FJ1452",
+   "texels": 21911,
+   "texels_raw": 21904
+  },
+  {
+   "id": 42,
+   "key": "external_oblique",
+   "side": "L",
+   "en": "External oblique",
+   "it": "Obliquo esterno",
+   "wger": [
+    14
+   ],
+   "source": "BodyParts3D FJ1452M",
+   "texels": 22035,
+   "texels_raw": 22001
+  },
+  {
+   "id": 43,
+   "key": "erector_spinae",
+   "side": "R",
+   "en": "Erector spinae",
+   "it": "Erettori della colonna",
+   "wger": [],
+   "source": "BodyParts3D FJ1527 FJ1528 FJ1535 FJ1544",
+   "texels": 3298,
+   "texels_raw": 3249
+  },
+  {
+   "id": 44,
+   "key": "erector_spinae",
+   "side": "L",
+   "en": "Erector spinae",
+   "it": "Erettori della colonna",
+   "wger": [],
+   "source": "BodyParts3D FJ1527M FJ1528M FJ1535M FJ1544M",
+   "texels": 3255,
+   "texels_raw": 3242
+  },
+  {
+   "id": 45,
+   "key": "gluteus_maximus",
+   "side": "R",
+   "en": "Gluteus maximus",
+   "it": "Grande gluteo",
+   "wger": [
+    8
+   ],
+   "source": "BodyParts3D FJ1418",
+   "texels": 6028,
+   "texels_raw": 5936
+  },
+  {
+   "id": 46,
+   "key": "gluteus_maximus",
+   "side": "L",
+   "en": "Gluteus maximus",
+   "it": "Grande gluteo",
+   "wger": [
+    8
+   ],
+   "source": "BodyParts3D FJ1418M",
+   "texels": 5998,
+   "texels_raw": 5918
+  },
+  {
+   "id": 47,
+   "key": "gluteus_medius",
+   "side": "R",
+   "en": "Gluteus medius",
+   "it": "Medio gluteo",
+   "wger": [],
+   "source": "BodyParts3D FJ1419",
+   "texels": 3377,
+   "texels_raw": 3330
+  },
+  {
+   "id": 48,
+   "key": "gluteus_medius",
+   "side": "L",
+   "en": "Gluteus medius",
+   "it": "Medio gluteo",
+   "wger": [],
+   "source": "BodyParts3D FJ1419M",
+   "texels": 3364,
+   "texels_raw": 3330
+  },
+  {
+   "id": 49,
+   "key": "tensor_fasciae_latae",
+   "side": "R",
+   "en": "Tensor fasciae latae",
+   "it": "Tensore della fascia lata",
+   "wger": [],
+   "source": "BodyParts3D FJ1438",
+   "texels": 39,
+   "texels_raw": 66
+  },
+  {
+   "id": 50,
+   "key": "tensor_fasciae_latae",
+   "side": "L",
+   "en": "Tensor fasciae latae",
+   "it": "Tensore della fascia lata",
+   "wger": [],
+   "source": "BodyParts3D FJ1438M",
+   "texels": 90,
+   "texels_raw": 137
+  },
+  {
+   "id": 51,
+   "key": "rectus_femoris",
+   "side": "R",
+   "en": "Rectus femoris",
+   "it": "Retto femorale",
+   "wger": [
+    10
+   ],
+   "source": "BodyParts3D FJ1433",
+   "texels": 6895,
+   "texels_raw": 6896
+  },
+  {
+   "id": 52,
+   "key": "rectus_femoris",
+   "side": "L",
+   "en": "Rectus femoris",
+   "it": "Retto femorale",
+   "wger": [
+    10
+   ],
+   "source": "BodyParts3D FJ1433M",
+   "texels": 6802,
+   "texels_raw": 6807
+  },
+  {
+   "id": 53,
+   "key": "vastus_lateralis",
+   "side": "R",
+   "en": "Vastus lateralis",
+   "it": "Vasto laterale",
+   "wger": [
+    10
+   ],
+   "source": "BodyParts3D FJ1442",
+   "texels": 5046,
+   "texels_raw": 4973
+  },
+  {
+   "id": 54,
+   "key": "vastus_lateralis",
+   "side": "L",
+   "en": "Vastus lateralis",
+   "it": "Vasto laterale",
+   "wger": [
+    10
+   ],
+   "source": "BodyParts3D FJ1442M",
+   "texels": 5258,
+   "texels_raw": 5140
+  },
+  {
+   "id": 55,
+   "key": "vastus_medialis",
+   "side": "R",
+   "en": "Vastus medialis",
+   "it": "Vasto mediale",
+   "wger": [
+    10
+   ],
+   "source": "BodyParts3D FJ1443",
+   "texels": 2029,
+   "texels_raw": 2036
+  },
+  {
+   "id": 56,
+   "key": "vastus_medialis",
+   "side": "L",
+   "en": "Vastus medialis",
+   "it": "Vasto mediale",
+   "wger": [
+    10
+   ],
+   "source": "BodyParts3D FJ1443M",
+   "texels": 1994,
+   "texels_raw": 2004
+  },
+  {
+   "id": 57,
+   "key": "sartorius",
+   "side": "R",
+   "en": "Sartorius",
+   "it": "Sartorio",
+   "wger": [],
+   "source": "BodyParts3D FJ1434",
+   "texels": 7292,
+   "texels_raw": 7276
+  },
+  {
+   "id": 58,
+   "key": "sartorius",
+   "side": "L",
+   "en": "Sartorius",
+   "it": "Sartorio",
+   "wger": [],
+   "source": "BodyParts3D FJ1434M",
+   "texels": 7029,
+   "texels_raw": 7005
+  },
+  {
+   "id": 59,
+   "key": "adductors",
+   "side": "R",
+   "en": "Adductors",
+   "it": "Adduttori",
+   "wger": [],
+   "source": "BodyParts3D FJ1402 FJ1403 FJ1421 FJ1427",
+   "texels": 7485,
+   "texels_raw": 7530
+  },
+  {
+   "id": 60,
+   "key": "adductors",
+   "side": "L",
+   "en": "Adductors",
+   "it": "Adduttori",
+   "wger": [],
+   "source": "BodyParts3D FJ1402M FJ1403M FJ1421M FJ1427M",
+   "texels": 7600,
+   "texels_raw": 7588
+  },
+  {
+   "id": 61,
+   "key": "biceps_femoris",
+   "side": "R",
+   "en": "Biceps femoris",
+   "it": "Bicipite femorale",
+   "wger": [
+    11
+   ],
+   "source": "BodyParts3D FJ1395 FJ1444",
+   "texels": 5003,
+   "texels_raw": 4963
+  },
+  {
+   "id": 62,
+   "key": "biceps_femoris",
+   "side": "L",
+   "en": "Biceps femoris",
+   "it": "Bicipite femorale",
+   "wger": [
+    11
+   ],
+   "source": "BodyParts3D FJ1395M FJ1444M",
+   "texels": 5197,
+   "texels_raw": 5223
+  },
+  {
+   "id": 63,
+   "key": "medial_hamstrings",
+   "side": "R",
+   "en": "Semitendinosus and semimembranosus",
+   "it": "Semitendinoso e semimembranoso",
+   "wger": [],
+   "source": "BodyParts3D FJ1436 FJ1435",
+   "texels": 5851,
+   "texels_raw": 5848
+  },
+  {
+   "id": 64,
+   "key": "medial_hamstrings",
+   "side": "L",
+   "en": "Semitendinosus and semimembranosus",
+   "it": "Semitendinoso e semimembranoso",
+   "wger": [],
+   "source": "BodyParts3D FJ1436M FJ1435M",
+   "texels": 5878,
+   "texels_raw": 5865
+  },
+  {
+   "id": 65,
+   "key": "gastrocnemius",
+   "side": "R",
+   "en": "Gastrocnemius",
+   "it": "Gastrocnemio",
+   "wger": [
+    7
+   ],
+   "source": "BodyParts3D FJ1394 FJ1397",
+   "texels": 7481,
+   "texels_raw": 7469
+  },
+  {
+   "id": 66,
+   "key": "gastrocnemius",
+   "side": "L",
+   "en": "Gastrocnemius",
+   "it": "Gastrocnemio",
+   "wger": [
+    7
+   ],
+   "source": "BodyParts3D FJ1394M FJ1397M",
+   "texels": 7523,
+   "texels_raw": 7513
+  },
+  {
+   "id": 67,
+   "key": "soleus",
+   "side": "R",
+   "en": "Soleus",
+   "it": "Soleo",
+   "wger": [
+    15
+   ],
+   "source": "BodyParts3D FJ1437",
+   "texels": 3185,
+   "texels_raw": 3215
+  },
+  {
+   "id": 68,
+   "key": "soleus",
+   "side": "L",
+   "en": "Soleus",
+   "it": "Soleo",
+   "wger": [
+    15
+   ],
+   "source": "BodyParts3D FJ1437M",
+   "texels": 3187,
+   "texels_raw": 3210
+  },
+  {
+   "id": 69,
+   "key": "tibialis_anterior",
+   "side": "R",
+   "en": "Tibialis anterior",
+   "it": "Tibiale anteriore",
+   "wger": [],
+   "source": "BodyParts3D FJ1439",
+   "texels": 4443,
+   "texels_raw": 4370
+  },
+  {
+   "id": 70,
+   "key": "tibialis_anterior",
+   "side": "L",
+   "en": "Tibialis anterior",
+   "it": "Tibiale anteriore",
+   "wger": [],
+   "source": "BodyParts3D FJ1439M",
+   "texels": 4436,
+   "texels_raw": 4392
+  },
+  {
+   "id": 71,
+   "key": "fibularis",
+   "side": "R",
+   "en": "Fibularis longus",
+   "it": "Peroneo lungo",
+   "wger": [],
+   "source": "BodyParts3D FJ1410",
+   "texels": 3165,
+   "texels_raw": 3337
+  },
+  {
+   "id": 72,
+   "key": "fibularis",
+   "side": "L",
+   "en": "Fibularis longus",
+   "it": "Peroneo lungo",
+   "wger": [],
+   "source": "BodyParts3D FJ1410M",
+   "texels": 3238,
+   "texels_raw": 3389
+  },
+  {
+   "id": 73,
+   "key": "sternocleidomastoid",
+   "side": "R",
+   "en": "Sternocleidomastoid",
+   "it": "Sternocleidomastoideo",
+   "wger": [],
+   "source": "BodyParts3D FJ1595",
+   "texels": 5267,
+   "texels_raw": 5210
+  },
+  {
+   "id": 74,
+   "key": "sternocleidomastoid",
+   "side": "L",
+   "en": "Sternocleidomastoid",
+   "it": "Sternocleidomastoideo",
+   "wger": [],
+   "source": "BodyParts3D FJ1573",
+   "texels": 3347,
+   "texels_raw": 3408
+  }
+ ]
+}

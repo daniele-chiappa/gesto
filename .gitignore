@@ -1,0 +1,13 @@
+/target/
+/dist/
+/web/node_modules/
+/web/dist/
+/out/
+*.pyc
+__pycache__/
+.DS_Store
+/web/pkg/
+/web/spike/assets/
+/web/spike/pkg/
+/dist/
+/tools/local.env

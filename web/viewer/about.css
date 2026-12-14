@@ -1,0 +1,6 @@
+body { font: 14px/1.5 system-ui, sans-serif; margin: 1rem; max-width: 64rem; }
+h1 { font-size: 1.3rem; }
+h2 { font-size: 1.1rem; margin-top: 1.5rem; }
+table { border-collapse: collapse; margin: .25rem 0 1rem; font-size: 13px; }
+td, th { padding: .1rem 1rem .1rem 0; text-align: left; vertical-align: top; }
+td:last-child a { margin-right: .5rem; }

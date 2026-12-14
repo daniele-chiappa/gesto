@@ -1,0 +1,88 @@
+# The pose library: starting points for the editor (a new pose, or the
+# chosen one replaced) and for agents (`catalog`). Each pose has its angles
+# and the contacts it is made for; `it` and `about_it` are what the editor
+# shows, `en` and `about` what an agent reads.
+- id: standing
+  it: In piedi
+  en: Standing
+  about: standing, arms along the body, palms facing the thighs
+  about_it: in piedi, braccia lungo il corpo, palmi verso le cosce
+  contacts: {foot_l: floor, foot_r: floor}
+  pose: {}
+- id: squat_bottom
+  it: Squat, in basso
+  en: Squat, bottom
+  about: thighs level, trunk leaning forward, arms forward with the palms down
+  about_it: cosce parallele al pavimento, busto in avanti, braccia avanti con i palmi in giù
+  contacts: {foot_l: floor, foot_r: floor}
+  pose: {hip: 100, knee: 110, ankle: 28, trunk: 22, shoulder: 110, forearm: 85}
+- id: lunge_bottom
+  it: Affondo, in basso
+  en: Lunge, bottom
+  about: left leg forward, the back knee near the floor on the ball of the foot, hands on the hips
+  about_it: gamba sinistra avanti, il ginocchio dietro vicino al pavimento sull'avampiede, mani sui fianchi
+  contacts: {foot_l: floor, toes_r: floor, hand_l: hip_l, hand_r: hip_r}
+  pose: {trunk: -6, hip_l: 85, knee_l: 90, ankle_l: 8, hip_r: {flexion: 10, abduction: 4}, knee_r: 98, ankle_r: 20}
+- id: hip_hinge
+  it: Cerniera d'anca
+  en: Hip hinge
+  about: trunk leaning forward from the hips with a straight back, knees soft, arms hanging (bottom of a Romanian deadlift)
+  about_it: busto in avanti dalle anche con la schiena dritta, ginocchia morbide, braccia che pendono (stacco rumeno in basso)
+  contacts: {foot_l: floor, foot_r: floor}
+  pose: {hip: 75, knee: 20, ankle: 5, trunk: 5, shoulder: 65}
+- id: calf_raise_top
+  it: Sulle punte
+  en: On the toes
+  about: standing on the balls of the feet, heels up (top of a calf raise)
+  about_it: in piedi sugli avampiedi, talloni sollevati (calf raise in alto)
+  contacts: {toes_l: floor, toes_r: floor}
+  pose: {body: {pitch: 6}, ankle: -35}
+- id: plank_high
+  it: Plank sulle mani
+  en: High plank
+  about: body straight on the hands and the toes, arms straight under the shoulders (top of a push-up)
+  about_it: corpo dritto su mani e punte dei piedi, braccia tese sotto le spalle (piegamento in alto)
+  contacts: {hand_l: floor, hand_r: floor, toes_l: floor, toes_r: floor}
+  pose: {body: {pitch: 72}, shoulder: 75, forearm: 85, wrist: -85}
+- id: pushup_bottom
+  it: Piegamento, in basso
+  en: Push-up, bottom
+  about: chest near the floor, elbows about 45° from the body
+  about_it: petto vicino al pavimento, gomiti a circa 45° dal corpo
+  contacts: {hand_l: floor, hand_r: floor, toes_l: floor, toes_r: floor}
+  pose: {body: {pitch: 84}, shoulder: {flexion: 17, abduction: 46, rotation: 12}, elbow: 114, forearm: 83, wrist: -50}
+- id: hands_on_hips
+  it: Mani sui fianchi
+  en: Hands on the hips
+  about: standing, hands on the hips; the IK finds the arms
+  about_it: in piedi, mani sui fianchi; le braccia le trova l'IK
+  contacts: {foot_l: floor, foot_r: floor, hand_l: hip_l, hand_r: hip_r}
+  pose: {}
+- id: hands_behind_head
+  it: Mani dietro la testa
+  en: Hands behind the head
+  about: standing, hands behind the head, elbows out; the IK finds the arms
+  about_it: in piedi, mani dietro la testa, gomiti in fuori; le braccia le trova l'IK
+  contacts: {foot_l: floor, foot_r: floor, hand_l: head, hand_r: head}
+  pose: {}
+- id: arms_forward
+  it: Braccia avanti
+  en: Arms forward
+  about: standing, arms level in front, palms down
+  about_it: in piedi, braccia tese in avanti all'altezza delle spalle, palmi in giù
+  contacts: {foot_l: floor, foot_r: floor}
+  pose: {shoulder: 90, forearm: 85}
+- id: arms_out
+  it: Braccia aperte
+  en: Arms out to the side
+  about: standing, arms level out to the side, palms down
+  about_it: in piedi, braccia aperte all'altezza delle spalle, palmi in giù
+  contacts: {foot_l: floor, foot_r: floor}
+  pose: {shoulder: {abduction: 90}}
+- id: arms_overhead
+  it: Braccia in alto
+  en: Arms overhead
+  about: standing, arms straight up, palms facing each other
+  about_it: in piedi, braccia tese in alto, palmi uno verso l'altro
+  contacts: {foot_l: floor, foot_r: floor}
+  pose: {shoulder: 170}
