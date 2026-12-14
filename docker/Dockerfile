@@ -16,7 +16,7 @@ ARG BUILD=prebuilt
 # The toolchain: Rust for Alpine (the command links musl), the wasm target,
 # wasm-bindgen and wasm-opt at the versions the crates need, python3 for the
 # licenses page. Every version at least two weeks old when it was pinned.
-FROM rust:1.99.1-alpine3.24@sha256:44819b27be4c97b0e4d7203bd2e02c4820f97700211b6a37fb4c246a2de59383 AS toolchain
+FROM rust:1.100.0-alpine3.24@sha256:8d0e82abfdf9a38071e07cabc5afba4ddbe077631a80e4e742a760c38beadc33 AS toolchain
 ARG WASM_BINDGEN=0.2.129
 ARG BINARYEN=version_133
 ARG BINARYEN_SHA256=2dc9c7813f5375db93d96ead4b78222fcc3e2677bbb832297af4797782a37489
