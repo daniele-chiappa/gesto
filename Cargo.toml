@@ -24,7 +24,7 @@ web-sys = "=0.3.106"
 console_error_panic_hook = "=0.1.7"
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
-serde-saphyr = "=2.2.0"
+serde-saphyr = "=3.0.0"
 gesto-core = { path = "crates/gesto-core" }
 gesto-render = { path = "crates/gesto-render" }
 
