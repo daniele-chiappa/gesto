@@ -12,7 +12,7 @@ publish = false
 # Every version at least 14 days old when pinned (tools/crate-age.py checks Cargo.lock).
 # wgpu 31.0.x is 14 days old on 2026-12-19: until then 30.0.2.
 [workspace.dependencies]
-wgpu = { version = "=30.0.2", default-features = false }
+wgpu = { version = "=31.0.1", default-features = false }
 glam = { version = "=0.34.2", features = ["bytemuck"] }
 bytemuck = { version = "=1.25.2", features = ["derive"] }
 gltf = { version = "=1.4.1", default-features = false, features = ["utils", "names"] }
